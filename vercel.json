@@ -1,0 +1,14 @@
+{
+    "cleanUrls": true,
+    "outputDirectory": "dist",
+    "rewrites": [
+        {
+            "source": "/login",
+            "destination": "/login.html"
+        },
+        {
+            "source": "/admin",
+            "destination": "/admin.html"
+        }
+    ]
+}
